@@ -34,6 +34,7 @@ public class TestDetails extends envSetUp {
 		System.out.println("URL is "+actualresult);
 		String expectedresult="https://practicetestautomation.com/practice-test-login/";
 		Assert.assertEquals(expectedresult, actualresult);
+		System.out.println("hello eclipse");
 		
 	}
 
